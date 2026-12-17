@@ -7,16 +7,15 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def cargar(n):
-    t = (ROOT / "layers" / f"{n}.js").read_text(encoding="utf8")
+def cargar():
     rows = []
-    for f in json.loads(t[t.index("=") + 1:])["features"]:
-        p = f["properties"]; lon, lat = f["geometry"]["coordinates"]
-        rows.append({**p, "lon": lon, "lat": lat})
+    for f in json.loads((ROOT / "data" / "puntos.geojson").read_text(encoding="utf8"))["features"]:
+        lon, lat = f["geometry"]["coordinates"]
+        rows.append({**f["properties"], "lon": lon, "lat": lat})
     return pd.DataFrame(rows)
 
 
-df = pd.concat([cargar("LocalizacinUsuarias_3"), cargar("LocalizacinConductoras_2")], ignore_index=True)
+df = cargar()
 U, C = df[df.rol == "Usuaria"], df[df.rol == "Conductora"]
 
 
@@ -127,7 +126,7 @@ main{{max-width:920px;margin:auto;padding:32px 20px 64px}}h1{{font-size:2rem;mar
 svg{{width:100%;height:auto}}.ax{{font-size:12px;fill:var(--fg)}}.vl{{font-size:11px;fill:var(--mu)}}.lg{{font-size:12px;fill:var(--fg)}}
 table{{border-collapse:collapse;width:100%}}td,th{{padding:6px 8px;border-bottom:1px solid var(--ln);text-align:right}}td:first-child,th:first-child{{text-align:left}}
 .nota{{background:color-mix(in srgb,var(--ac) 10%,transparent);border-radius:10px;padding:10px 14px;font-size:.9rem}}</style><main>
-<h1>UpGirl · Reporte de insights</h1><p class="sub">Basado en datos anonimizados y generalizados · {len(df)} registros publicados</p>
+<p><a href="../index.html">← Volver al visor</a></p><h1>UpGirl · Reporte de insights</h1><p class="sub">Basado en datos anonimizados y generalizados · {len(df)} registros publicados</p>
 <div class="k"><div><b>{tot['usuarias']}</b>usuarias</div><div><b>{tot['conductoras']}</b>conductoras</div><div><b>{tot['razon']}</b>usuarias por conductora</div><div><b>{dstat['mediana_km']} km</b>distancia mediana a conductora</div></div>
 <h2>Hallazgos</h2>{li(h1)}
 <h2>Oferta y demanda por comuna</h2>{barras([(i, int(r.Usuaria), int(r.Conductora)) for i, r in com.head(12).iterrows()], "Usuarias y conductoras por comuna")}
