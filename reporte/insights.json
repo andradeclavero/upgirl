@@ -1,0 +1,175 @@
+{
+ "totales": {
+  "usuarias": 220,
+  "conductoras": 91,
+  "razon": 2.42
+ },
+ "por_region": [
+  {
+   "region": "Metropolitana de Santiago",
+   "Conductora": 71,
+   "Usuaria": 197,
+   "razon": 2.77
+  },
+  {
+   "region": "Valparaíso",
+   "Conductora": 20,
+   "Usuaria": 23,
+   "razon": 1.15
+  }
+ ],
+ "top5_comunas": [
+  {
+   "comuna": "Santiago",
+   "Conductora": 6,
+   "Usuaria": 19,
+   "total": 25,
+   "razon": 3.17
+  },
+  {
+   "comuna": "Las Condes",
+   "Conductora": 7,
+   "Usuaria": 16,
+   "total": 23,
+   "razon": 2.29
+  },
+  {
+   "comuna": "Ñuñoa",
+   "Conductora": 4,
+   "Usuaria": 15,
+   "total": 19,
+   "razon": 3.75
+  },
+  {
+   "comuna": "Viña del Mar",
+   "Conductora": 7,
+   "Usuaria": 8,
+   "total": 15,
+   "razon": 1.14
+  },
+  {
+   "comuna": "La Florida",
+   "Conductora": 2,
+   "Usuaria": 13,
+   "total": 15,
+   "razon": 6.5
+  }
+ ],
+ "participacion_top5_pct": 31.2,
+ "participacion_rm_pct": 86.2,
+ "comunas_sin_conductora": [
+  "Quilicura",
+  "Recoleta",
+  "Cerro Navia"
+ ],
+ "comunas_deficit_oferta": [
+  {
+   "comuna": "La Florida",
+   "Conductora": 2,
+   "Usuaria": 13,
+   "total": 15,
+   "razon": 6.5
+  },
+  {
+   "comuna": "Villa Alemana",
+   "Conductora": 1,
+   "Usuaria": 6,
+   "total": 7,
+   "razon": 6.0
+  },
+  {
+   "comuna": "El Bosque",
+   "Conductora": 1,
+   "Usuaria": 6,
+   "total": 7,
+   "razon": 6.0
+  },
+  {
+   "comuna": "Conchalí",
+   "Conductora": 1,
+   "Usuaria": 5,
+   "total": 6,
+   "razon": 5.0
+  },
+  {
+   "comuna": "Estación Central",
+   "Conductora": 1,
+   "Usuaria": 5,
+   "total": 6,
+   "razon": 5.0
+  },
+  {
+   "comuna": "Renca",
+   "Conductora": 2,
+   "Usuaria": 9,
+   "total": 11,
+   "razon": 4.5
+  },
+  {
+   "comuna": "Maipú",
+   "Conductora": 3,
+   "Usuaria": 12,
+   "total": 15,
+   "razon": 4.0
+  },
+  {
+   "comuna": "Ñuñoa",
+   "Conductora": 4,
+   "Usuaria": 15,
+   "total": 19,
+   "razon": 3.75
+  },
+  {
+   "comuna": "Santiago",
+   "Conductora": 6,
+   "Usuaria": 19,
+   "total": 25,
+   "razon": 3.17
+  },
+  {
+   "comuna": "Puente Alto",
+   "Conductora": 3,
+   "Usuaria": 9,
+   "total": 12,
+   "razon": 3.0
+  },
+  {
+   "comuna": "Las Condes",
+   "Conductora": 7,
+   "Usuaria": 16,
+   "total": 23,
+   "razon": 2.29
+  },
+  {
+   "comuna": "La Cisterna",
+   "Conductora": 2,
+   "Usuaria": 4,
+   "total": 6,
+   "razon": 2.0
+  },
+  {
+   "comuna": "Pudahuel",
+   "Conductora": 2,
+   "Usuaria": 4,
+   "total": 6,
+   "razon": 2.0
+  }
+ ],
+ "comunas_exceso_oferta": [
+  {
+   "comuna": "Valparaíso",
+   "Conductora": 6,
+   "Usuaria": 2,
+   "total": 8,
+   "razon": 0.33
+  }
+ ],
+ "distancia_usuaria_a_conductora": {
+  "mediana_km": 1.3,
+  "p90_km": 3.1,
+  "pct_2km": 76.4,
+  "pct_5km": 98.6,
+  "pct_mas_10km": 0.0
+ },
+ "nota": "Calculado sobre datos anonimizados y generalizados (k>=5); 15% de registros fue suprimido. Distancias aproximadas."
+}
